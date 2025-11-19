@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lonz Flawls Aura | Luxury Beauty Superstore</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@100;200;300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Variables for Design System */
+        :root {
+            --rose-gold: #E8C2C0;
+            --blush-pink: #F9E6E9;
+            --champagne-beige: #F5E5D7;
+            --pearl-white: #FAFAFA;
+            --charcoal-black: #2A2A2A;
+            --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.05);
+            --shadow-medium: 0 8px 30px rgba(0, 0, 0, 0.08);
+            --border-radius: 12px;
+            --transition: all 0.3s ease;
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 2rem;
+            --spacing-lg: 4rem;
+            --spacing-xl: 6rem;
+        }
+
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            background-color: var(--pearl-white);
+            color: var(--charcoal-black);
+            line-height: 1.6;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23e8c2c0' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+            margin-bottom: var(--spacing-sm);
+            line-height: 1.3;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 600;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+        }
+
+        p {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        button {
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-sm);
+        }
+
+        section {
+            padding: var(--spacing-lg) 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 1.8rem;
+            border-radius: var(--border-radius);
+            font-weight: 400;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .btn-primary {
+            background-color: var(--rose-gold);
+            color: var(--charcoal-black);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--blush-pink);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            border: 1px solid var(--rose-gold);
+            color: var(--charcoal-black);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--rose-gold);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .mb-sm {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .mb-md {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .mb-lg {
+            margin-bottom: var(--spacing-lg);
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--pearl-white);
+            box-shadow: var(--shadow-soft);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--spacing-sm) 0;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--charcoal-black);
+        }
+
+        .logo span {
+            color: var(--rose-gold);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav li {
+            margin-left: var(--spacing-md);
+        }
+
+        nav a {
+            font-weight: 400;
+            position: relative;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: -4px;
+            left: 0;
+            background-color: var(--rose-gold);
+            transition: var(--transition);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+        }
+
+        .header-actions button {
+            background: none;
+            border: none;
+            margin-left: var(--spacing-sm);
+            font-size: 1.2rem;
+            color: var(--charcoal-black);
+        }
+
+        .header-actions button:hover {
+            color: var(--rose-gold);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: var(--rose-gold);
+            color: var(--charcoal-black);
+            font-size: 0.7rem;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--blush-pink) 0%, var(--champagne-beige) 100%);
+            padding: var(--spacing-xl) 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 600px;
+        }
+
+        .hero h1 {
+            margin-bottom: var(--spacing-md);
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: var(--spacing-lg);
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: var(--spacing-sm);
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+
+        /* Categories Section */
+        .categories {
+            padding: var(--spacing-lg) 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: var(--spacing-sm);
+        }
+
+        .category-card {
+            background-color: var(--pearl-white);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+            text-align: center;
+            padding: var(--spacing-md);
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .category-icon {
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-sm);
+            color: var(--rose-gold);
+        }
+
+        .category-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: var(--spacing-xs);
+        }
+
+        /* Products Section */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: var(--spacing-md);
+        }
+
+        .product-card {
+            background-color: var(--pearl-white);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .product-image {
+            height: 200px;
+            background-color: var(--blush-pink);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--rose-gold);
+            font-size: 3rem;
+        }
+
+        .product-info {
+            padding: var(--spacing-sm);
+        }
+
+        .product-title {
+            font-size: 1.1rem;
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .product-brand {
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .pricing-tiers {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .pricing-tier {
+            flex: 1;
+            text-align: center;
+            padding: 0.5rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .pricing-tier.basic {
+            background-color: #f5f5f5;
+        }
+
+        .pricing-tier.signature {
+            background-color: var(--rose-gold);
+            transform: scale(1.05);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .pricing-tier.prestige {
+            background-color: var(--champagne-beige);
+        }
+
+        .pricing-tier:hover {
+            transform: scale(1.05);
+        }
+
+        .tier-name {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            margin-bottom: 0.2rem;
+        }
+
+        .tier-price {
+            font-weight: 500;
+        }
+
+        .add-to-cart {
+            width: 100%;
+            padding: 0.7rem;
+            background-color: var(--charcoal-black);
+            color: var(--pearl-white);
+            border-radius: var(--border-radius);
+            font-weight: 400;
+            transition: var(--transition);
+        }
+
+        .add-to-cart:hover {
+            background-color: var(--rose-gold);
+            color: var(--charcoal-black);
+        }
+
+        /* Services Section */
+        .services {
+            background-color: var(--blush-pink);
+            padding: var(--spacing-lg) 0;
+        }
+
+        .providers-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--spacing-md);
+        }
+
+        .provider-card {
+            background-color: var(--pearl-white);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+        }
+
+        .provider-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .provider-image {
+            height: 180px;
+            background-color: var(--champagne-beige);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--rose-gold);
+            font-size: 2.5rem;
+        }
+
+        .provider-info {
+            padding: var(--spacing-sm);
+        }
+
+        .provider-name {
+            font-size: 1.2rem;
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .provider-specialty {
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .provider-rating {
+            display: flex;
+            align-items: center;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .stars {
+            color: var(--rose-gold);
+            margin-right: var(--spacing-xs);
+        }
+
+        .book-now {
+            width: 100%;
+            padding: 0.7rem;
+            background-color: var(--rose-gold);
+            color: var(--charcoal-black);
+            border-radius: var(--border-radius);
+            font-weight: 400;
+            transition: var(--transition);
+        }
+
+        .book-now:hover {
+            background-color: var(--charcoal-black);
+            color: var(--pearl-white);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--charcoal-black);
+            color: var(--pearl-white);
+            padding: var(--spacing-lg) 0;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: var(--spacing-md);
+        }
+
+        .footer-column h3 {
+            font-size: 1.2rem;
+            margin-bottom: var(--spacing-sm);
+            color: var(--rose-gold);
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column li {
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .footer-column a:hover {
+            color: var(--rose-gold);
+        }
+
+        .newsletter-form {
+            display: flex;
+            margin-top: var(--spacing-sm);
+        }
+
+        .newsletter-input {
+            flex: 1;
+            padding: 0.7rem;
+            border: none;
+            border-radius: var(--border-radius) 0 0 var(--border-radius);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .newsletter-btn {
+            padding: 0 1rem;
+            background-color: var(--rose-gold);
+            color: var(--charcoal-black);
+            border-radius: 0 var(--border-radius) var(--border-radius) 0;
+            font-weight: 500;
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: var(--spacing-lg);
+            padding-top: var(--spacing-sm);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--charcoal-black);
+            color: var(--pearl-white);
+            padding: var(--spacing-sm) var(--spacing-md);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-medium);
+            z-index: 1001;
+            display: flex;
+            align-items: center;
+            transform: translateY(100px);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .toast-icon {
+            margin-right: var(--spacing-sm);
+            color: var(--rose-gold);
+        }
+
+        /* Modal */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1002;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal {
+            background-color: var(--pearl-white);
+            border-radius: var(--border-radius);
+            width: 90%;
+            max-width: 500px;
+            padding: var(--spacing-lg);
+            box-shadow: var(--shadow-medium);
+            transform: translateY(20px);
+            transition: var(--transition);
+        }
+
+        .modal-overlay.active .modal {
+            transform: translateY(0);
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--charcoal-black);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .categories-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .providers-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .categories-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .providers-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            nav ul {
+                display: none;
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .mobile-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                height: 100vh;
+                background-color: var(--pearl-white);
+                box-shadow: var(--shadow-medium);
+                z-index: 1001;
+                transition: var(--transition);
+                padding: var(--spacing-lg);
+            }
+
+            .mobile-menu.active {
+                right: 0;
+            }
+
+            .mobile-menu-header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: var(--spacing-lg);
+            }
+
+            .mobile-menu-close {
+                background: none;
+                border: none;
+                font-size: 1.5rem;
+                cursor: pointer;
+            }
+
+            .mobile-nav ul {
+                list-style: none;
+            }
+
+            .mobile-nav li {
+                margin-bottom: var(--spacing-sm);
+            }
+
+            .mobile-nav a {
+                font-size: 1.2rem;
+                display: block;
+                padding: var(--spacing-xs) 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .categories-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">Lonz <span>Flawls Aura</span></a>
+            
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="account-btn">
+                    <i class="fas fa-user"></i>
+                </button>
+                <button class="cart-btn" style="position: relative;">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <a href="#" class="logo">Lonz <span>Flawls Aura</span></a>
+            <button class="mobile-menu-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <nav class="mobile-nav">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Elevate Your Beauty Ritual</h1>
+                <p>Discover luxury beauty products and premium services curated for the modern woman. Experience the perfect fusion of elegance and self-care.</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary">Shop Now</a>
+                    <a href="#" class="btn btn-secondary">Book Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Explore Our Collections</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Skincare</h3>
+                    <p>Nourish your skin</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Makeup</h3>
+                    <p>Express your beauty</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-wind"></i>
+                    </div>
+                    <h3>Fragrance</h3>
+                    <p>Signature scents</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>Lingerie</h3>
+                    <p>Intimate elegance</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>Hair</h3>
+                    <p>Luxurious locks</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Beauty Services</h3>
+                    <p>Professional care</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="products">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Luminous Serum</h3>
+                        <p class="product-brand">by Celestial Skin</p>
+                        <div class="pricing-tiers">
+                            <div class="pricing-tier basic">
+                                <div class="tier-name">Basic</div>
+                                <div class="tier-price">$45</div>
+                            </div>
+                            <div class="pricing-tier signature">
+                                <div class="tier-name">Signature</div>
+                                <div class="tier-price">$65</div>
+                            </div>
+                            <div class="pricing-tier prestige">
+                                <div class="tier-name">Prestige</div>
+                                <div class="tier-price">$95</div>
+                            </div>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Velvet Lipstick</h3>
+                        <p class="product-brand">by Rose Petal Cosmetics</p>
+                        <div class="pricing-tiers">
+                            <div class="pricing-tier basic">
+                                <div class="tier-name">Basic</div>
+                                <div class="tier-price">$28</div>
+                            </div>
+                            <div class="pricing-tier signature">
+                                <div class="tier-name">Signature</div>
+                                <div class="tier-price">$42</div>
+                            </div>
+                            <div class="pricing-tier prestige">
+                                <div class="tier-name">Prestige</div>
+                                <div class="tier-price">$68</div>
+                            </div>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-spray-can"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Ethereal Perfume</h3>
+                        <p class="product-brand">by Scent of Serenity</p>
+                        <div class="pricing-tiers">
+                            <div class="pricing-tier basic">
+                                <div class="tier-name">Basic</div>
+                                <div class="tier-price">$75</div>
+                            </div>
+                            <div class="pricing-tier signature">
+                                <div class="tier-name">Signature</div>
+                                <div class="tier-price">$110</div>
+                            </div>
+                            <div class="pricing-tier prestige">
+                                <div class="tier-name">Prestige</div>
+                                <div class="tier-price">$165</div>
+                            </div>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Overnight Mask</h3>
+                        <p class="product-brand">by Moonlight Skincare</p>
+                        <div class="pricing-tiers">
+                            <div class="pricing-tier basic">
+                                <div class="tier-name">Basic</div>
+                                <div class="tier-price">$38</div>
+                            </div>
+                            <div class="pricing-tier signature">
+                                <div class="tier-name">Signature</div>
+                                <div class="tier-price">$55</div>
+                            </div>
+                            <div class="pricing-tier prestige">
+                                <div class="tier-name">Prestige</div>
+                                <div class="tier-price">$82</div>
+                            </div>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Beauty Services</h2>
+            <div class="providers-grid">
+                <!-- Provider 1 -->
+                <div class="provider-card">
+                    <div class="provider-image">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="provider-info">
+                        <h3 class="provider-name">Sophia Laurent</h3>
+                        <p class="provider-specialty">Master Makeup Artist</p>
+                        <div class="provider-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span>4.7 (128 reviews)</span>
+                        </div>
+                        <div class="pricing-tiers">
+                            <div class="pricing-tier basic">
+                                <div class="tier-name">Basic</div>
+                                <div class="tier-price">$85</div>
+                            </div>
+                            <div class="pricing-tier signature">
+                                <div class="tier-name">Signature</div>
+                                <div class="tier-price">$120</div>
+                            </div>
+                            <div class="pricing-tier prestige">
+                                <div class="tier-name">Prestige</div>
+                                <div class="tier-price">$195</div>
+                            </div>
+                        </div>
+                        <button class="book-now">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Provider 2 -->
+                <div class="provider-card">
+                    <div class="provider-image">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="provider-info">
+                        <h3 class="provider-name">Isabella Rossi</h3>
+                        <p class="provider-specialty">Skincare Specialist</p>
+                        <div class="provider-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>5.0 (94 reviews)</span>
+                        </div>
+                        <div class="pricing-tiers">
+                            <div class="pricing-tier basic">
+                                <div class="tier-name">Basic</div>
+                                <div class="tier-price">$65</div>
+                            </div>
+                            <div class="pricing-tier signature">
+                                <div class="tier-name">Signature</div>
+                                <div class="tier-price">$95</div>
+                            </div>
+                            <div class="pricing-tier prestige">
+                                <div class="tier-name">Prestige</div>
+                                <div class="tier-price">$145</div>
+                            </div>
+                        </div>
+                        <button class="book-now">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Provider 3 -->
+                <div class="provider-card">
+                    <div class="provider-image">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="provider-info">
+                        <h3 class="provider-name">Chloe Bennett</h3>
+                        <p class="provider-specialty">Lash & Brow Artist</p>
+                        <div class="provider-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span>4.3 (76 reviews)</span>
+                        </div>
+                        <div class="pricing-tiers">
+                            <div class="pricing-tier basic">
+                                <div class="tier-name">Basic</div>
+                                <div class="tier-price">$55</div>
+                            </div>
+                            <div class="pricing-tier signature">
+                                <div class="tier-name">Signature</div>
+                                <div class="tier-price">$80</div>
+                            </div>
+                            <div class="pricing-tier prestige">
+                                <div class="tier-name">Prestige</div>
+                                <div class="tier-price">$125</div>
+                            </div>
+                        </div>
+                        <button class="book-now">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Lonz Flawls Aura</h3>
+                    <p>Your destination for luxury beauty products and premium services. Experience elegance redefined.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="#">Skincare</a></li>
+                        <li><a href="#">Makeup</a></li>
+                        <li><a href="#">Fragrance</a></li>
+                        <li><a href="#">Lingerie</a></li>
+                        <li><a href="#">Hair Care</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Makeup Artists</a></li>
+                        <li><a href="#">Skincare Specialists</a></li>
+                        <li><a href="#">Lash Technicians</a></li>
+                        <li><a href="#">Hair Stylists</a></li>
+                        <li><a href="#">Beauty Consultants</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to receive updates on new products and exclusive offers.</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your email">
+                        <button type="submit" class="newsletter-btn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Lonz Flawls Aura. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast">
+        <div class="toast-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <div class="toast-message">Item added to cart!</div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal-overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>Quick View</h3>
+                <button class="modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-content">
+                <p>This would show product details in a real implementation.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Basic JavaScript functionality for the front-end
+
+        // Mobile Menu Toggle
+        const hamburger = document.querySelector('.hamburger');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const mobileMenuClose = document.querySelector('.mobile-menu-close');
+
+        hamburger.addEventListener('click', () => {
+            mobileMenu.classList.add('active');
+        });
+
+        mobileMenuClose.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+        });
+
+        // Cart functionality
+        let cartCount = 0;
+        const cartButtons = document.querySelectorAll('.add-to-cart');
+        const cartCountElement = document.querySelector('.cart-count');
+        const toast = document.querySelector('.toast');
+
+        cartButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                cartCount++;
+                cartCountElement.textContent = cartCount;
+                
+                // Show toast notification
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 3000);
+            });
+        });
+
+        // Modal functionality
+        const modalOverlay = document.querySelector('.modal-overlay');
+        const modalClose = document.querySelector('.modal-close');
+        const productCards = document.querySelectorAll('.product-card');
+
+        productCards.forEach(card => {
+            card.addEventListener('click', (e) => {
+                if (!e.target.classList.contains('add-to-cart') && 
+                    !e.target.classList.contains('pricing-tier') &&
+                    !e.target.parentElement.classList.contains('pricing-tier')) {
+                    modalOverlay.classList.add('active');
+                }
+            });
+        });
+
+        modalClose.addEventListener('click', () => {
+            modalOverlay.classList.remove('active');
+        });
+
+        modalOverlay.addEventListener('click', (e) => {
+            if (e.target === modalOverlay) {
+                modalOverlay.classList.remove('active');
+            }
+        });
+
+        // Pricing tier selection
+        const pricingTiers = document.querySelectorAll('.pricing-tier');
+
+        pricingTiers.forEach(tier => {
+            tier.addEventListener('click', () => {
+                // Remove active class from all tiers in the same product
+                const parentProduct = tier.closest('.product-card, .provider-card');
+                const allTiers = parentProduct.querySelectorAll('.pricing-tier');
+                allTiers.forEach(t => t.classList.remove('signature'));
+                
+                // Add active class to clicked tier
+                tier.classList.add('signature');
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Simple scroll reveal animation
+        const revealElements = document.querySelectorAll('.category-card, .product-card, .provider-card');
+        
+        const revealOnScroll = () => {
+            revealElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.style.opacity = "1";
+                    element.style.transform = "translateY(0)";
+                }
+            });
+        };
+
+        // Set initial state for animation
+        revealElements.forEach(element => {
+            element.style.opacity = "0";
+            element.style.transform = "translateY(20px)";
+            element.style.transition = "opacity 0.6s ease, transform 0.6s ease";
+        });
+
+        window.addEventListener('scroll', revealOnScroll);
+        // Initial check
+        revealOnScroll();
+    </script>
+
+    <!-- Font Awesome for Icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+  </html>
